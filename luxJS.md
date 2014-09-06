@@ -17,13 +17,13 @@ We love the name "Flux" (Latin for "flow") and wanted something that gave an app
 ##API Documentation
 (This section will be growing and changing for a while!)
 
-* A Diagram of How Actions are Dispatched in lux
-* lux-specific React Components
-* ActionCreators
-* Stores
-* Dispatcher
-* ActionCoordinator
-* Message Contracts
+* [How Actions are Dispatched in lux]()
+* [lux-specific React Components]()
+* [ActionCreators]()
+* [Stores]()
+* [Dispatcher]()
+* [ActionCoordinator]()
+* [Message Contracts]()
 
 ##Philosophy
-There are already a handful of other Flux-style implementations (and they're quite nice) - so why build our own? What were/are our goals? Are we *insane*? Find out the answer to those - and more - questions by reading about the lux philosophy.
+There are already a handful of other Flux-style implementations (and they're quite nice) - so why build our own? What were/are our goals? Are we *insane*? Find out the answer to those - and more - questions by reading about [the lux philosophy]().
