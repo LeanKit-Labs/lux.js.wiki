@@ -17,7 +17,7 @@ We love the name "Flux" (Latin for "flow") and wanted something that gave an app
 ##API Documentation
 (This section will be growing and changing for a while!)
 
-* [How Actions are Dispatched in lux](./HowActionsAreDispatched)
+* [How Actions are Dispatched in lux](./How-Actions-Are-Dispatched-in-lux)
 * [lux-specific React Components](./LuxSpecificReactComponents)
 * [ActionCreators](./ActionCreators)
 * [Stores](./Stores)
