@@ -12,9 +12,7 @@ We love the name "Flux" (Latin for "flow") and wanted something that gave an app
 * [ReactJS](http://facebook.github.io/react/)
 * [traceur](https://github.com/google/traceur-compiler) (lux is written in ES6, so it depends on the traceur runtime lib for non-ES6 environments)
 * [postal](https://github.com/postaljs/postal.js)
-* [postal.request-response](https://github.com/postaljs/postal.request-response)
 * [machina](https://github.com/ifandelse/machina.js)
-* [when.js](https://github.com/cujojs/when)
 
 ##API Documentation
 (This section will be growing and changing for a while!)
